@@ -1,0 +1,1279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Saravanan Stores | Departmental Store</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- ============================= -->
+<!-- LEFT MENU BUTTON -->
+<!-- ============================= -->
+
+<button class="menu-button"
+        onclick="openMenu()">
+
+    ☰
+
+</button>
+
+
+
+<!-- ============================= -->
+<!-- SIDE MENU -->
+<!-- ============================= -->
+
+<div id="side-menu" class="side-menu">
+
+
+    <button class="close-menu"
+            onclick="closeMenu()">
+
+        ✕
+
+    </button>
+
+
+    <div class="side-logo">
+
+        <div class="side-logo-icon">
+            🏪
+        </div>
+
+        <h2>Saravanan Stores</h2>
+
+        <p>Departmental Store</p>
+
+    </div>
+
+
+
+    <div class="menu-links">
+
+
+        <a href="#home"
+           onclick="closeMenu()">
+
+            🏠
+            <span data-en="Home"
+                  data-ta="முகப்பு">
+                Home
+            </span>
+
+        </a>
+
+
+
+        <a href="#categories"
+           onclick="closeMenu()">
+
+            🛍️
+            <span data-en="Categories"
+                  data-ta="வகைகள்">
+                Categories
+            </span>
+
+        </a>
+
+
+
+        <a href="#products"
+           onclick="closeMenu()">
+
+            🛒
+            <span data-en="Products"
+                  data-ta="பொருட்கள்">
+                Products
+            </span>
+
+        </a>
+
+
+
+        <a href="#services"
+           onclick="closeMenu()">
+
+            🧰
+            <span data-en="Our Services"
+                  data-ta="எங்கள் சேவைகள்">
+                Our Services
+            </span>
+
+        </a>
+
+
+
+        <a href="#about"
+           onclick="closeMenu()">
+
+            ℹ️
+            <span data-en="About Us"
+                  data-ta="எங்களை பற்றி">
+                About Us
+            </span>
+
+        </a>
+
+
+
+        <a href="#contact"
+           onclick="closeMenu()">
+
+            📞
+            <span data-en="Contact Us"
+                  data-ta="தொடர்பு கொள்ள">
+                Contact Us
+            </span>
+
+        </a>
+
+    </div>
+
+
+
+    <!-- LANGUAGE -->
+
+    <div class="language-box">
+
+        <h3>
+
+            🌐
+            <span data-en="Language"
+                  data-ta="மொழி">
+                Language
+            </span>
+
+        </h3>
+
+
+        <div class="language-buttons">
+
+            <button onclick="changeLanguage('en')">
+                English
+            </button>
+
+            <button onclick="changeLanguage('ta')">
+                தமிழ்
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- OFFLINE NOTICE -->
+
+    <div class="offline-menu">
+
+        <div class="offline-icon">
+            🏪
+        </div>
+
+        <strong
+            data-en="Offline Store"
+            data-ta="நேரடி கடை">
+            Offline Store
+        </strong>
+
+        <p
+            data-en="Online orders are not available."
+            data-ta="ஆன்லைன் ஆர்டர் வசதி இல்லை.">
+            Online orders are not available.
+        </p>
+
+    </div>
+
+
+</div>
+
+
+
+<!-- MENU OVERLAY -->
+
+<div id="menu-overlay"
+     class="menu-overlay"
+     onclick="closeMenu()">
+</div>
+
+
+
+<!-- ============================= -->
+<!-- HEADER -->
+<!-- ============================= -->
+
+<header>
+
+
+    <div class="logo">
+
+        <div class="logo-icon">
+            🏪
+        </div>
+
+
+        <div>
+
+            <h1>
+                Saravanan Stores
+            </h1>
+
+            <p
+                data-en="Departmental Store"
+                data-ta="பல்பொருள் அங்காடி">
+
+                Departmental Store
+
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <nav>
+
+        <a href="#home">
+            Home
+        </a>
+
+        <a href="#categories">
+            Categories
+        </a>
+
+        <a href="#products">
+            Products
+        </a>
+
+        <a href="#services">
+            Services
+        </a>
+
+        <a href="#contact">
+            Contact
+        </a>
+
+    </nav>
+
+
+</header>
+
+
+
+<!-- ============================= -->
+<!-- HOME / HERO -->
+<!-- ============================= -->
+
+<section id="home"
+         class="hero">
+
+
+    <div class="hero-content">
+
+
+        <div class="welcome-badge">
+
+            ⭐
+            <span
+                data-en="Welcome to Saravanan Stores"
+                data-ta="சரவணன் ஸ்டோர்ஸிற்கு வரவேற்கிறோம்">
+
+                Welcome to Saravanan Stores
+
+            </span>
+
+        </div>
+
+
+
+        <h2>
+
+            <span
+                data-en="Everything You Need,"
+                data-ta="உங்களுக்கு தேவையான அனைத்தும்,">
+
+                Everything You Need,
+
+            </span>
+
+            <br>
+
+            <span class="highlight">
+
+                <span
+                    data-en="All in One Place"
+                    data-ta="ஒரே இடத்தில்">
+
+                    All in One Place
+
+                </span>
+
+            </span>
+
+        </h2>
+
+
+
+        <p
+            data-en="Your trusted local departmental store for groceries, fresh vegetables, milk, curd, snacks, cow feed, cement, jute bags, mobile recharge, gaming top-up and more."
+
+            data-ta="மளிகை பொருட்கள், புதிய காய்கறிகள், பால், தயிர், தின்பண்டங்கள், மாட்டுத் தீவனம், சிமெண்ட், சணல் பைகள், மொபைல் ரீசார்ஜ், கேமிங் டாப்-அப் மற்றும் பல பொருட்களுக்கு உங்கள் நம்பகமான உள்ளூர் கடை.">
+
+            Your trusted local departmental store for groceries,
+            fresh vegetables, milk, curd, snacks, cow feed,
+            cement, jute bags, mobile recharge, gaming top-up
+            and more.
+
+        </p>
+
+
+
+        <div class="hero-buttons">
+
+            <a href="#categories"
+               class="primary-button">
+
+                🛍️
+
+                <span
+                    data-en="Explore Categories"
+                    data-ta="வகைகளை பார்க்க">
+
+                    Explore Categories
+
+                </span>
+
+            </a>
+
+
+            <a href="#contact"
+               class="secondary-button">
+
+                📍
+
+                <span
+                    data-en="Visit Our Store"
+                    data-ta="எங்கள் கடைக்கு வரவும்">
+
+                    Visit Our Store
+
+                </span>
+
+            </a>
+
+        </div>
+
+
+
+        <div class="offline-label">
+
+            🏪
+
+            <span
+                data-en="Offline Shopping Only • Visit Our Store"
+
+                data-ta="நேரடி கடை விற்பனை மட்டும் • எங்கள் கடைக்கு வரவும்">
+
+                Offline Shopping Only • Visit Our Store
+
+            </span>
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- ============================= -->
+<!-- QUICK FEATURES -->
+<!-- ============================= -->
+
+<section class="features">
+
+
+    <div class="feature-card">
+
+        <div class="feature-icon">
+            🥬
+        </div>
+
+        <h3
+            data-en="Fresh Products"
+            data-ta="புதிய பொருட்கள்">
+
+            Fresh Products
+
+        </h3>
+
+        <p
+            data-en="Fresh vegetables and daily essentials"
+
+            data-ta="புதிய காய்கறிகள் மற்றும் அன்றாட தேவைகள்">
+
+            Fresh vegetables and daily essentials
+
+        </p>
+
+    </div>
+
+
+
+    <div class="feature-card">
+
+        <div class="feature-icon">
+            🛒
+        </div>
+
+        <h3
+            data-en="Wide Variety"
+            data-ta="பல வகையான பொருட்கள்">
+
+            Wide Variety
+
+        </h3>
+
+        <p
+            data-en="Many products for your everyday needs"
+
+            data-ta="உங்கள் அன்றாட தேவைகளுக்கு பல பொருட்கள்">
+
+            Many products for your everyday needs
+
+        </p>
+
+    </div>
+
+
+
+    <div class="feature-card">
+
+        <div class="feature-icon">
+            💰
+        </div>
+
+        <h3
+            data-en="Affordable"
+            data-ta="நியாயமான விலை">
+
+            Affordable
+
+        </h3>
+
+        <p
+            data-en="Quality products at reasonable prices"
+
+            data-ta="நியாயமான விலையில் தரமான பொருட்கள்">
+
+            Quality products at reasonable prices
+
+        </p>
+
+    </div>
+
+
+
+    <div class="feature-card">
+
+        <div class="feature-icon">
+            🤝
+        </div>
+
+        <h3
+            data-en="Local & Trusted"
+            data-ta="நம்பகமான உள்ளூர் கடை">
+
+            Local & Trusted
+
+        </h3>
+
+        <p
+            data-en="Serving our local customers"
+
+            data-ta="எங்கள் உள்ளூர் வாடிக்கையாளர்களுக்கு சேவை">
+
+            Serving our local customers
+
+        </p>
+
+    </div>
+
+
+</section>
+
+
+
+<!-- ============================= -->
+<!-- CATEGORIES -->
+<!-- ============================= -->
+
+<section id="categories"
+         class="section">
+
+
+    <div class="section-heading">
+
+        <span class="section-tag">
+            SHOP
+        </span>
+
+        <h2
+            data-en="Our Categories"
+            data-ta="எங்கள் வகைகள்">
+
+            Our Categories
+
+        </h2>
+
+        <p
+            data-en="Explore the products available at Saravanan Stores"
+
+            data-ta="சரவணன் ஸ்டோர்ஸில் கிடைக்கும் பொருட்களை பார்க்கவும்">
+
+            Explore the products available at Saravanan Stores
+
+        </p>
+
+    </div>
+
+
+
+    <div class="category-container">
+
+
+        <div class="category-card vegetables"
+             onclick="filterCategory('Vegetables')">
+
+            <div class="category-icon">
+                🥬
+            </div>
+
+            <h3
+                data-en="Vegetables"
+                data-ta="காய்கறிகள்">
+
+                Vegetables
+
+            </h3>
+
+            <p
+                data-en="Fresh vegetables"
+                data-ta="புதிய காய்கறிகள்">
+
+                Fresh vegetables
+
+            </p>
+
+        </div>
+
+
+
+        <div class="category-card groceries"
+             onclick="filterCategory('Groceries')">
+
+            <div class="category-icon">
+                🛒
+            </div>
+
+            <h3
+                data-en="Groceries"
+                data-ta="மளிகை பொருட்கள்">
+
+                Groceries
+
+            </h3>
+
+            <p
+                data-en="Daily essentials"
+                data-ta="அன்றாட தேவைகள்">
+
+                Daily essentials
+
+            </p>
+
+        </div>
+
+
+
+        <div class="category-card dairy"
+             onclick="filterCategory('Milk')">
+
+            <div class="category-icon">
+                🥛
+            </div>
+
+            <h3
+                data-en="Milk & Curd"
+                data-ta="பால் மற்றும் தயிர்">
+
+                Milk & Curd
+
+            </h3>
+
+            <p
+                data-en="Fresh dairy products"
+                data-ta="புதிய பால் பொருட்கள்">
+
+                Fresh dairy products
+
+            </p>
+
+        </div>
+
+
+
+        <div class="category-card snacks"
+             onclick="filterCategory('Snacks')">
+
+            <div class="category-icon">
+                🍪
+            </div>
+
+            <h3
+                data-en="Snacks"
+                data-ta="தின்பண்டங்கள்">
+
+                Snacks
+
+            </h3>
+
+            <p
+                data-en="Biscuits & snacks"
+                data-ta="பிஸ்கட் மற்றும் தின்பண்டங்கள்">
+
+                Biscuits & snacks
+
+            </p>
+
+        </div>
+
+
+
+        <div class="category-card cow"
+             onclick="filterCategory('Cow Feed')">
+
+            <div class="category-icon">
+                🐄
+            </div>
+
+            <h3
+                data-en="Cow Feed"
+                data-ta="மாட்டுத் தீவனம்">
+
+                Cow Feed
+
+            </h3>
+
+            <p
+                data-en="Animal feed"
+                data-ta="கால்நடை தீவனம்">
+
+                Animal feed
+
+            </p>
+
+        </div>
+
+
+
+        <div class="category-card cement"
+             onclick="filterCategory('Cement')">
+
+            <div class="category-icon">
+                🧱
+            </div>
+
+            <h3
+                data-en="Cement"
+                data-ta="சிமெண்ட்">
+
+                Cement
+
+            </h3>
+
+            <p
+                data-en="Construction materials"
+                data-ta="கட்டுமான பொருட்கள்">
+
+                Construction materials
+
+            </p>
+
+        </div>
+
+
+
+        <div class="category-card jute"
+             onclick="filterCategory('Jute Bags')">
+
+            <div class="category-icon">
+                👜
+            </div>
+
+            <h3
+                data-en="Jute Bags"
+                data-ta="சணல் பைகள்">
+
+                Jute Bags
+
+            </h3>
+
+            <p
+                data-en="Eco-friendly bags"
+                data-ta="சுற்றுச்சூழல் நட்பு பைகள்">
+
+                Eco-friendly bags
+
+            </p>
+
+        </div>
+
+
+
+        <div class="category-card gaming"
+             onclick="filterCategory('Gaming')">
+
+            <div class="category-icon">
+                🎮
+            </div>
+
+            <h3
+                data-en="Gaming Top-Up"
+                data-ta="கேமிங் டாப்-அப்">
+
+                Gaming Top-Up
+
+            </h3>
+
+            <p
+                data-en="Gaming recharge"
+                data-ta="கேமிங் ரீசார்ஜ்">
+
+                Gaming recharge
+
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- ============================= -->
+<!-- PRODUCTS -->
+<!-- ============================= -->
+
+<section id="products"
+         class="section products-section">
+
+
+    <div class="section-heading">
+
+        <span class="section-tag">
+            PRODUCTS
+        </span>
+
+        <h2
+            data-en="Products Available In Store"
+            data-ta="கடையில் கிடைக்கும் பொருட்கள்">
+
+            Products Available In Store
+
+        </h2>
+
+        <p
+            data-en="Browse our products. To purchase, please visit our physical store."
+
+            data-ta="எங்கள் பொருட்களை பார்க்கவும். வாங்க எங்கள் கடைக்கு நேரில் வரவும்.">
+
+            Browse our products. To purchase,
+            please visit our physical store.
+
+        </p>
+
+    </div>
+
+
+
+    <div class="search-container">
+
+        <input
+            type="text"
+            id="search"
+            placeholder="🔎 Search products..."
+            onkeyup="searchProducts()"
+        >
+
+    </div>
+
+
+
+    <div id="product-container"
+         class="product-container">
+
+    </div>
+
+
+</section>
+
+
+
+<!-- ============================= -->
+<!-- OFFLINE NOTICE -->
+<!-- ============================= -->
+
+<section class="offline-section">
+
+
+    <div class="offline-content">
+
+        <div class="big-store-icon">
+            🏪
+        </div>
+
+
+        <div>
+
+            <h2
+                data-en="Shopping Made Easy at Our Store"
+
+                data-ta="எங்கள் கடையில் எளிதான ஷாப்பிங்">
+
+                Shopping Made Easy at Our Store
+
+            </h2>
+
+
+            <p
+                data-en="This website is only for viewing our products and services. We do not accept online orders or online purchases. Please visit Saravanan Stores to buy our products."
+
+                data-ta="இந்த இணையதளம் எங்கள் பொருட்கள் மற்றும் சேவைகளை பார்ப்பதற்காக மட்டுமே. ஆன்லைன் ஆர்டர்கள் அல்லது ஆன்லைன் கொள்முதல் வசதி இல்லை. பொருட்களை வாங்க சரவணன் ஸ்டோர்ஸிற்கு நேரில் வரவும்.">
+
+                This website is only for viewing our products
+                and services. We do not accept online orders
+                or online purchases. Please visit Saravanan
+                Stores to buy our products.
+
+            </p>
+
+        </div>
+
+    </div>
+
+
+</section>
+
+
+
+<!-- ============================= -->
+<!-- SERVICES -->
+<!-- ============================= -->
+
+<section id="services"
+         class="section">
+
+
+    <div class="section-heading">
+
+        <span class="section-tag">
+            SERVICES
+        </span>
+
+        <h2
+            data-en="Our Services"
+            data-ta="எங்கள் சேவைகள்">
+
+            Our Services
+
+        </h2>
+
+    </div>
+
+
+
+    <div class="services-container">
+
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                📱
+            </div>
+
+            <h3
+                data-en="Mobile Recharge"
+                data-ta="மொபைல் ரீசார்ஜ்">
+
+                Mobile Recharge
+
+            </h3>
+
+            <p
+                data-en="Mobile recharge service available at our store."
+
+                data-ta="எங்கள் கடையில் மொபைல் ரீசார்ஜ் சேவை கிடைக்கும்.">
+
+                Mobile recharge service available
+                at our store.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                🎮
+            </div>
+
+            <h3
+                data-en="Gaming Top-Up"
+                data-ta="கேமிங் டாப்-அப்">
+
+                Gaming Top-Up
+
+            </h3>
+
+            <p
+                data-en="Gaming top-up and recharge services."
+
+                data-ta="கேமிங் டாப்-அப் மற்றும் ரீசார்ஜ் சேவைகள்.">
+
+                Gaming top-up and recharge services.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                🧱
+            </div>
+
+            <h3
+                data-en="Cement Sales"
+                data-ta="சிமெண்ட் விற்பனை">
+
+                Cement Sales
+
+            </h3>
+
+            <p
+                data-en="Cement available for construction requirements."
+
+                data-ta="கட்டுமான தேவைகளுக்கு சிமெண்ட் கிடைக்கும்.">
+
+                Cement available for construction
+                requirements.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                👜
+            </div>
+
+            <h3
+                data-en="Jute Bags"
+                data-ta="சணல் பைகள்">
+
+                Jute Bags
+
+            </h3>
+
+            <p
+                data-en="Eco-friendly jute bags available."
+
+                data-ta="சுற்றுச்சூழலுக்கு உகந்த சணல் பைகள் கிடைக்கும்.">
+
+                Eco-friendly jute bags available.
+
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- ============================= -->
+<!-- ABOUT -->
+<!-- ============================= -->
+
+<section id="about"
+         class="about-section">
+
+
+    <div class="about-box">
+
+
+        <div class="about-icon">
+            🏪
+        </div>
+
+
+        <div>
+
+            <span class="section-tag">
+                ABOUT
+            </span>
+
+
+            <h2
+                data-en="About Saravanan Stores"
+                data-ta="சரவணன் ஸ்டோர்ஸ் பற்றி">
+
+                About Saravanan Stores
+
+            </h2>
+
+
+            <p
+                data-en="Saravanan Stores is a local departmental store serving customers with everyday essentials and useful services."
+
+                data-ta="சரவணன் ஸ்டோர்ஸ் எங்கள் வாடிக்கையாளர்களுக்கு அன்றாட தேவையான பொருட்கள் மற்றும் பயனுள்ள சேவைகளை வழங்கும் உள்ளூர் பல்பொருள் அங்காடியாகும்.">
+
+                Saravanan Stores is a local departmental
+                store serving customers with everyday
+                essentials and useful services.
+
+            </p>
+
+
+            <p
+                data-en="We provide groceries, vegetables, milk, curd, snacks, cow feed, cement, jute bags, mobile recharge, gaming top-up and much more."
+
+                data-ta="மளிகை பொருட்கள், காய்கறிகள், பால், தயிர், தின்பண்டங்கள், மாட்டுத் தீவனம், சிமெண்ட், சணல் பைகள், மொபைல் ரீசார்ஜ், கேமிங் டாப்-அப் மற்றும் பல பொருட்களை வழங்குகிறோம்.">
+
+                We provide groceries, vegetables, milk,
+                curd, snacks, cow feed, cement, jute bags,
+                mobile recharge, gaming top-up and much more.
+
+            </p>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- ============================= -->
+<!-- CONTACT -->
+<!-- ============================= -->
+
+<section id="contact"
+         class="contact-section">
+
+
+    <div class="section-heading">
+
+        <span class="section-tag">
+            CONTACT
+        </span>
+
+        <h2
+            data-en="Visit Saravanan Stores"
+            data-ta="சரவணன் ஸ்டோர்ஸிற்கு வரவும்">
+
+            Visit Saravanan Stores
+
+        </h2>
+
+        <p
+            data-en="We welcome you to our store."
+
+            data-ta="எங்கள் கடைக்கு உங்களை அன்புடன் வரவேற்கிறோம்.">
+
+            We welcome you to our store.
+
+        </p>
+
+    </div>
+
+
+
+    <div class="contact-container">
+
+
+        <div class="contact-card">
+
+            <div class="contact-icon">
+                📍
+            </div>
+
+            <h3
+                data-en="Address"
+                data-ta="முகவரி">
+
+                Address
+
+            </h3>
+
+            <p>
+                Saravanan Stores<br>
+                Your Area<br>
+                Tamil Nadu, India
+            </p>
+
+        </div>
+
+
+
+        <div class="contact-card">
+
+            <div class="contact-icon">
+                📞
+            </div>
+
+            <h3
+                data-en="Phone"
+                data-ta="தொலைபேசி">
+
+                Phone
+
+            </h3>
+
+            <p>
+                +91 XXXXX XXXXX
+            </p>
+
+        </div>
+
+
+
+        <div class="contact-card">
+
+            <div class="contact-icon">
+                🕐
+            </div>
+
+            <h3
+                data-en="Opening Hours"
+                data-ta="திறந்திருக்கும் நேரம்">
+
+                Opening Hours
+
+            </h3>
+
+            <p
+                data-en="Monday - Sunday"
+                data-ta="திங்கள் - ஞாயிறு">
+
+                Monday - Sunday
+
+            </p>
+
+            <p>
+                7:00 AM - 9:00 PM
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- ============================= -->
+<!-- FOOTER -->
+<!-- ============================= -->
+
+<footer>
+
+
+    <div class="footer-logo">
+        🏪
+    </div>
+
+
+    <h2>
+        Saravanan Stores
+    </h2>
+
+
+    <p
+        data-en="Your Everyday Departmental Store"
+
+        data-ta="உங்கள் அன்றாட தேவைகளுக்கான பல்பொருள் அங்காடி">
+
+        Your Everyday Departmental Store
+
+    </p>
+
+
+    <div class="footer-line"></div>
+
+
+    <p class="offline-footer">
+
+        🏪
+
+        <span
+            data-en="Offline Shopping Only"
+
+            data-ta="நேரடி கடை விற்பனை மட்டும்">
+
+            Offline Shopping Only
+
+        </span>
+
+    </p>
+
+
+    <p class="copyright">
+        © 2026 Saravanan Stores. All Rights Reserved.
+    </p>
+
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
